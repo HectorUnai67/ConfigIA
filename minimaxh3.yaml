@@ -41,5 +41,5 @@ downloads:
     dest: ${WORKSPACE}/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors
   - url: https://huggingface.co/prithivMLmods/MiniMax-H3-Facial-Realism-CloseUp/resolve/main/minimax-h3-facial-realism-closeup-cp2000.safetensors  # 2.95 GB
     dest: ${WORKSPACE}/ComfyUI/models/loras/minimax-h3-facial-realism-closeup-cp2000.safetensors
-    - url: https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors  # 2.95 GB
+  - url: https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors  # 2.95 GB
     dest: ${WORKSPACE}/ComfyUI/models/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors
